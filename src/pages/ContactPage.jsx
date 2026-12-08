@@ -111,7 +111,6 @@ export default function ContactPage() {
     {
       label: 'Location',
       value: profile.location,
-      subtext: 'Experienced supporting banking teams across Africa, the Middle East, and Asia.',
       icon: <LocationIcon />,
     },
   ];
