@@ -180,28 +180,6 @@ export default function HomePage({ onNavigate }) {
           ))}
         </div>
       </section>
-
-      {/* CTA Banner */}
-      <section className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-2xl border border-sky-200 bg-sky-50/70 p-8 sm:flex-row sm:items-center">
-          <div>
-            <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
-              Looking for a T24 Environment &amp; Cloud Deployment Specialist?
-            </h2>
-            <p className="mt-2 max-w-2xl text-sm text-slate-600">
-              Let&apos;s connect to discuss Temenos T24 administration, CI/CD release automation,
-              OpenShift/EKS deployments, or COB reliability engineering.
-            </p>
-          </div>
-          <button
-            type="button"
-            onClick={() => onNavigate('contact')}
-            className="shrink-0 rounded-xl bg-slate-900 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-slate-800"
-          >
-            Get in Touch
-          </button>
-        </div>
-      </section>
     </div>
   );
 }

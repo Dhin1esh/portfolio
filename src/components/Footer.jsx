@@ -17,28 +17,6 @@ export default function Footer({ onNavigate }) {
             {profile.headline} · {profile.location}
           </p>
         </div>
-
-        <div className="flex flex-wrap items-center gap-4 text-sm text-slate-600">
-          {FOOTER_LINKS.map((link) => (
-            <button
-              key={link.id}
-              type="button"
-              onClick={() => onNavigate(link.id)}
-              className="transition-colors hover:text-sky-600"
-            >
-              {link.label}
-            </button>
-          ))}
-        </div>
-
-        <div className="text-xs text-slate-500">
-          <a
-            href={`mailto:${profile.email}`}
-            className="font-medium text-slate-600 transition-colors hover:text-sky-600"
-          >
-            {profile.email}
-          </a>
-        </div>
       </div>
     </footer>
   );

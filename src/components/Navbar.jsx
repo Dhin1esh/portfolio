@@ -35,7 +35,7 @@ export default function Navbar({ currentPage, onNavigate }) {
               {profile.name}
             </span>
             <span className="block text-xs text-slate-500">
-              Temenos T24 &amp; Cloud Ops
+              Temenos T24 Admin
             </span>
           </div>
         </button>

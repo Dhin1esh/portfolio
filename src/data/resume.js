@@ -9,6 +9,8 @@ export const profile = {
   implementationsCount: '6+',
   email: 'dhineshkumar281199@gmail.com',
   phone: '8608657302',
+  linkedin: 'https://www.linkedin.com/in/dhineshkum',
+  github: 'https://github.com/Dhin1esh',
   location: 'Chennai, India',
   summary:
     'Dedicated and results-driven IT Professional with over 4.3 years of experience specializing in Temenos T24/Transact administration, environment management, and deployment across non-cloud, hybrid, and containerized infrastructures. Proven track record leading 6+ major client banking implementations across Africa and the Middle East. Collaborated with Temenos and vendor-managed teams to align deployment practices with IT standards, while driving DevOps adoption to enhance scalability and performance.',
